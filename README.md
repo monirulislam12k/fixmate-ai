@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FixMate AI
+
+**Your Universal AI Repair Assistant**
+
+Describe the Problem. Discover the Fault. Find the Solution.
+
+FixMate AI is an AI-powered appliance troubleshooting platform designed to help users understand common household appliance problems through structured diagnosis and safe troubleshooting guidance.
+
+## Features
+
+- AI-powered appliance diagnosis
+- Bilingual support: English and Bangla
+- Multiple appliance categories
+- Problem summaries and reported facts
+- Possible causes of appliance issues
+- Safety warnings and safe external checks
+- Recommended next steps
+- Local diagnosis history
+
+## Supported Appliances
+
+- Refrigerator
+- Television
+- Air Conditioner
+- Washing Machine
+- Electric Fan
+
+## Technology Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Google Gemini API
 
 ## Getting Started
 
-First, run the development server:
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/monirulislam12k/fixmate-ai.git
+cd fixmate-ai
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure environment variables
+
+Create a `.env.local` file in the project root:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+GEMINI_MODEL=gemini-3.8-flash
+GEMINI_FALLBACK_MODEL=gemini-3.5-flash-lite
+```
+
+Never commit or share your API key.
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Status
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**Development in progress.**
 
-## Learn More
+Planned features include:
 
-To learn more about Next.js, take a look at the following resources:
+- User authentication
+- Cloud database and diagnosis history
+- Advanced AI image recognition
+- Payment integration
+- Enhanced animations and interactions
+- Production deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Safety Notice
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+FixMate AI provides informational troubleshooting guidance. It does not replace qualified technicians or professional repair services. Users should not open appliances or attempt hazardous electrical repairs.
 
-## Deploy on Vercel
+## Repository
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[GitHub — monirulislam12k/fixmate-ai](https://github.com/monirulislam12k/fixmate-ai)
